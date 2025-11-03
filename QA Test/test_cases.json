@@ -1,0 +1,5 @@
+[
+  { "id": 1, "query": "Hi there!", "expected": "Hello!" },
+  { "id": 2, "query": "What's your name?", "expected": "I'm a chatbot" },
+  { "id": 3, "query": "Bye", "expected": "Goodbye!" }
+]
